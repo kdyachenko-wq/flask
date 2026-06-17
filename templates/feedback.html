@@ -1,0 +1,24 @@
+HTML
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+        <meta charset="UTF-8">
+        <title>Зворотний зв'язок</title>
+</head>
+<body>
+        <h1>Залишіть ваше повідомлення</h1>
+
+        <form action="/feedback" method="POST">
+              <label for="username">Ваше ім'я:</label><br>
+               <input type="text" id="username" name="Кирил" required><br><br>
+
+               <label for="message">Повідомлення:</label><br>
+               <textarea id="message" name="Привіт" rows="4" required></textarea><br><br>
+
+                <button type="submit">Надіслати на сервер</button>
+         </form>
+
+<br><hr><br>
+<a href="/">На головну</a>
+</body>
+</html>
